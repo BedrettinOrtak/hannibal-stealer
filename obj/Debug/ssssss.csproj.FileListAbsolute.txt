@@ -1,0 +1,9 @@
+C:\Users\1\source\repos\ssssss\ssssss\obj\Debug\ssssss.csproj.AssemblyReference.cache
+C:\Users\1\source\repos\ssssss\ssssss\obj\Debug\ssssss.csproj.GenerateResource.cache
+C:\Users\1\source\repos\ssssss\ssssss\obj\Debug\ssssss.csproj.CoreCompileInputs.cache
+C:\Users\1\source\repos\ssssss\ssssss\bin\Debug\CefSharp.exe.config
+C:\Users\1\source\repos\ssssss\ssssss\bin\Debug\CefSharp.exe
+C:\Users\1\source\repos\ssssss\ssssss\bin\Debug\CefSharp.pdb
+C:\Users\1\source\repos\ssssss\ssssss\obj\Debug\SHARP.Properties.Resources.resources
+C:\Users\1\source\repos\ssssss\ssssss\obj\Debug\CefSharp.exe
+C:\Users\1\source\repos\ssssss\ssssss\obj\Debug\CefSharp.pdb

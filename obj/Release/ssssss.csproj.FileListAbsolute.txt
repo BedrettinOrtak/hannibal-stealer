@@ -1,0 +1,27 @@
+C:\Users\1\source\repos\ssssss\ssssss\obj\Release\ssssss.csproj.AssemblyReference.cache
+C:\Users\1\source\repos\ssssss\ssssss\obj\Release\SHARP.Properties.Resources.resources
+C:\Users\1\source\repos\ssssss\ssssss\obj\Release\ssssss.csproj.GenerateResource.cache
+C:\Users\1\source\repos\ssssss\ssssss\obj\Release\ssssss.csproj.CoreCompileInputs.cache
+C:\Users\1\Downloads\Telegram Desktop\source\ssssss\bin\Release\sharp.exe.config
+C:\Users\1\Downloads\Telegram Desktop\source\ssssss\bin\Release\sharp.exe
+C:\Users\1\Downloads\Telegram Desktop\source\ssssss\bin\Release\sharp.pdb
+C:\Users\1\Downloads\Telegram Desktop\source\ssssss\obj\Release\ssssss.csproj.AssemblyReference.cache
+C:\Users\1\Downloads\Telegram Desktop\source\ssssss\obj\Release\SHARP.Properties.Resources.resources
+C:\Users\1\Downloads\Telegram Desktop\source\ssssss\obj\Release\ssssss.csproj.GenerateResource.cache
+C:\Users\1\Downloads\Telegram Desktop\source\ssssss\obj\Release\ssssss.csproj.CoreCompileInputs.cache
+C:\Users\1\Downloads\Telegram Desktop\source\ssssss\obj\Release\sharp.exe
+C:\Users\1\Downloads\Telegram Desktop\source\ssssss\obj\Release\sharp.pdb
+C:\Users\Admin\Downloads\src (1)\ssssss\bin\Release\sharp.exe.config
+C:\Users\Admin\Downloads\src (1)\ssssss\bin\Release\sharp.exe
+C:\Users\Admin\Downloads\src (1)\ssssss\bin\Release\sharp.pdb
+C:\Users\Admin\Downloads\src (1)\ssssss\obj\Release\ssssss.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\src (1)\ssssss\obj\Release\SHARP.Properties.Resources.resources
+C:\Users\Admin\Downloads\src (1)\ssssss\obj\Release\ssssss.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\src (1)\ssssss\obj\Release\ssssss.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\src (1)\ssssss\obj\Release\sharp.exe
+C:\Users\Admin\Downloads\src (1)\ssssss\obj\Release\sharp.pdb
+C:\Users\1\source\repos\ssssss\ssssss\bin\Release\CefSharp.BrowsersSubprocess.exe.config
+C:\Users\1\source\repos\ssssss\ssssss\bin\Release\CefSharp.BrowsersSubprocess.exe
+C:\Users\1\source\repos\ssssss\ssssss\bin\Release\CefSharp.BrowsersSubprocess.pdb
+C:\Users\1\source\repos\ssssss\ssssss\obj\Release\CefSharp.BrowsersSubprocess.exe
+C:\Users\1\source\repos\ssssss\ssssss\obj\Release\CefSharp.BrowsersSubprocess.pdb
