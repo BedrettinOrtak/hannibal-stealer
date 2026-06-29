@@ -25,8 +25,6 @@ Amaç:
 - Bu davranışları tespit edebilecek **algılama kuralları** geliştirmek
 - Saldırgan tekniklerini **MITRE ATT&CK** çerçevesine oturtmak
 
-Bu depo bir "nasıl yapılır" rehberi **değildir**. Operasyonel detaylar,
-yapılandırma değerleri ve dağıtım yöntemleri bilinçli olarak hariç bırakılmıştır.
 
 ---
 
